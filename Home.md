@@ -1,6 +1,7 @@
-DB Analyzer is a tool for analysing databases so that they can be extracted and archived.
+DB Analyzer is a tool for analysing databases prior to extraction and archiving.
 
-The tool functions by first indexing the database schema. If there are no foreign keys present an algorithm is executed that finds all possible candidate keys and foreign keys. These relations will then be used in an automated analysis where a set of patterns are used to determine if a table is worth saving or not. The results of the analysis are presented to the user so that they may verify the result of the algorithm.
+The application works by connection to a user specified database and analysing its contents, tables and columns. This results in an **estimate** of which tables should be saved and which tables should not, based on if they have content, their relations to other tables and more.
+After running the analysis, the user is able to manually mark tables for saving or removal and transfer the final list to other applications to speed up the archiving process.
 
 ## Quick start
 
