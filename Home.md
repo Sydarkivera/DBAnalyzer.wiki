@@ -1,5 +1,3 @@
-# DBAnalyzer
-
 DB Analyzer is a tool for analysing databases so that they can be extracted and archived.
 
 The tool functions by first indexing the database schema. If there are no foreign keys present an algorithm is executed that finds all possible candidate keys and foreign keys. These relations will then be used in an automated analysis where a set of patterns are used to determine if a table is worth saving or not. The results of the analysis are presented to the user so that they may verify the result of the algorithm.
@@ -15,4 +13,6 @@ The tool functions by first indexing the database schema. If there are no foreig
 
 ## Documentation
 
-For more detailed documentation, see the pages Installation and Functions.
+For detailed documentation about the usage of this application, see the page [Usage.](https://github.com/Sydarkivera/DBAnalyzer/wiki/Usage)
+
+
