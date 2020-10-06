@@ -1,3 +1,6 @@
+# DB Analyzer
+<img src="https://github.com/Sydarkivera/DBAnalyzer/blob/master/images/4.JPG" width="500px" align="right">
+
 DB Analyzer is a tool for analysing databases prior to extraction and archiving.
 
 The application works by connection to a user specified database and analysing its contents, tables and columns. This results in an **estimate** of which tables should be saved and which tables should not, based on if they have content, their relations to other tables and more.
@@ -11,6 +14,8 @@ After running the analysis, the user is able to manually mark tables for saving 
 4. Test the connection before saving.
 5. Save and wait for the software to connect to your database.
 6. Analyse the database.
+
+
 
 ## Documentation
 
