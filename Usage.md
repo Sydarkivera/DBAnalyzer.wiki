@@ -3,6 +3,11 @@
 When the application is started the first time on a new computer the list will be empty. That is the list of your added databases.
 
 Add a new database by pressing the "New Database Connection" button in the top right corner.
+
+<img src="https://github.com/Sydarkivera/DBAnalyzer/blob/master/images/1.JPG" width="200px">
+
+<img src="https://github.com/Sydarkivera/DBAnalyzer/blob/master/images/2.JPG" width="300px" align="right">
+
 The application will ask you to specify:
 
 * **Server Label**: This is the name you choose for the connection.
@@ -31,6 +36,7 @@ In the table view you can see all the columns that are present in the table. You
 The search field above the list of tables can be used to search for a specific table or a column. Simply search for a term and the results will be shown instantly.
 
 ## Analysis
+<img src="https://github.com/Sydarkivera/DBAnalyzer/blob/master/images/5.JPG">
 
 Analysis consists of three steps.
 
@@ -39,14 +45,16 @@ The first step is the most time consuming and is required for the next steps. It
 When the first analysis is complete, the second step is unlocked which is relatively fast. This step uses the now available data to draw conclusions about what tables the user should be able to discard and what ones should be saved. The results are presented under "Verify tables". 
 
 ## Verifying tables
+<img src="https://github.com/Sydarkivera/DBAnalyzer/blob/master/images/7.JPG">
 
-The Verify tables page contains three sections. The first seciton highlights tables that are recommended for removal, based on their size. The application attempts to explain why you should remove each specific table.
+The Verify tables page contains three sections. The first section highlights tables that are recommended for removal, based on their size. The application attempts to explain why you should remove each specific table.
 
 The next sections highlights tables that don't have any relation to any other table. These tables usually don't contain any information worth saving, but due to uncertainty you are still required to verify the applications assumptions.
 
 The last step suggests tables that have relations but only relate to each other. In a well structured database the important information is linked together. At times, smaller groups of tables exist that relate to each other, but not to the larger group. These groups are usually part of an unused part of the application and usually don't contain any important information.
 
 ## Selecting tables worth saving
+<img src="https://github.com/Sydarkivera/DBAnalyzer/blob/master/images/9.JPG">
 
 To the left of every table name there is a small checkbox. This checkbox allows you to mark a table as worth saving or if it should be discarded. By default it is checked and yellow, meaning it is assumed to be worth saving but you haven't specified to do so. If you click the yellow checkbox it turns green, meaning you manually decided to save the table. Clicking a green checkmark marks the table to be removed, signified by a red. The application will set the checkbox as red automatically **only** if the table doesn't have any rows.
 
